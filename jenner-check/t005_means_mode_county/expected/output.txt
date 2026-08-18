@@ -1,0 +1,11 @@
+                Question 3 of 3: What is the most common length of stay before discharge in each county?
+       Rationale: This would help identify whether long stays could be attributed to more profitable facilities.
+
+
+     County  Most Common Length of Stay
+-----------  --------------------------
+Orange                              211
+Los Angeles                         150
+San Diego                           130
+Alameda                               .
+

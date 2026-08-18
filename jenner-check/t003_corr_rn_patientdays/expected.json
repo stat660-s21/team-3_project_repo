@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-18T21:30:00Z",
+  "_captured_run_id": "r_e3e76e77e781460e9236c88f9d00b4f1",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote ltcf_analytic_file (8 rows, 3 columns).",
+    "NOTE: PROC CORR data=ltcf_analytic_file",
+    "NOTE: PROC GPLOT data=ltcf_analytic_file"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

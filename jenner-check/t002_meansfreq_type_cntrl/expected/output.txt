@@ -1,0 +1,14 @@
+Question 1 of 3: Do the Investor Owned long term care facilities on average make more net income than the Not for Profit long term care facilities?
+Rationale: This should help identify if the type of ownership control impacts how profitable the long term care facility will be.
+
+
+Type of Ownership Control     Net Income
+-------------------------  -------------
+Investor Owned             $1,788,568.00
+Non Profit                   $248,253.00
+Kaiser Foundation            $120,000.00
+District                      $55,000.00
+County                      -$121,500.00
+
+                                        Net Income by Type of Ownership Control
+

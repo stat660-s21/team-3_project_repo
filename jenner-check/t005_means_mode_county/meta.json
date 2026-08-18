@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_means_mode_county",
+  "source_file": "STAT660-01_s21-team-3_data_analysis_by_SL.sas",
+  "source_blob_sha": "1d804b084e8db8f7e25e18e7940d527a270d8933",
+  "source_commit": "b2ba7566e58ef82b2c2f12701cb0e9084e2072b3",
+  "notes": "Research Question 3 (PROC MEANS mode by COUNTY_NAME -> PROC SORT -> PROC PRINT) adapted from the source; the %included data-prep pull-over-HTTP is replaced with an 11-row mock ltcf_analytic_file, including a county (Alameda) with two distinct singleton values to exercise SAS's documented no-unique-mode -> missing behavior. The source references the STACKODSOUTPUT summary column as bare 'Mode'; this bundle references it as 'DIS_LTC_PATIENT_HOSP_Mode' to work around the same Jenner STACKODSOUTPUT naming bug noted in t004's meta.json."
+}

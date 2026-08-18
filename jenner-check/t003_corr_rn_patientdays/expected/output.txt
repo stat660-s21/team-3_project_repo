@@ -1,0 +1,37 @@
+Question 2 of 3: Are the total hours worked by registered nurses dependent on the total patient census days? Does more patient days mean more hours have to be worked by the registered nurses?
+Rationale: This should help identify if the total patient census days are a significant factor in how many hours are worked by the registered nurses.
+
+                    The CORR Procedure
+                           1 Variables:    PRDHR_RN
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+PRDHR_RN             8  11523.62500   6630.14014   92189.00000  3782.00000  22807.00000
+PATIENT_DAYS         8  24902.50000  12650.94033  199220.00000  9800.00000  44998.00000
+   Pearson Correlation Coefficients, N = 8
+          Prob > |r| under H0: Rho=0
+            PRDHR_RN
+--------  --------
+PATIENT_DAYS   0.99397
+            <.0001
+                                Scatterplot of Hours worked by RN vs Total Patient Days
+
+PROC GPLOT Output
+Data: ltcf_analytic_file
+
+Variables: FAC_NO, PRDHR_RN, PATIENT_DAYS
+
+    FAC_NO    PRDHR_RN  PATIENT_DAYS
+----------  ----------  ------------
+    100001       22807         44998
+    100002        3782         10922
+    100003       15200         30500
+    100004        8000         18000
+    100005       11000         25000
+    100006        9600         21000
+    100007        4200          9800
+    100008       17600         39000
+
+FAC_NO: N=8, Min=100001, Max=100008, Mean=100004.5000, Sum=800036
+PRDHR_RN: N=8, Min=3782, Max=22807, Mean=11523.6250, Sum=92189
+PATIENT_DAYS: N=8, Min=9800, Max=44998, Mean=24902.5000, Sum=199220

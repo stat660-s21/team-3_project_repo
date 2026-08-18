@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_means_county",
+  "source_file": "STAT660-01_s21-team-3_data_analysis_by_SL.sas",
+  "source_blob_sha": "1d804b084e8db8f7e25e18e7940d527a270d8933",
+  "source_commit": "b2ba7566e58ef82b2c2f12701cb0e9084e2072b3",
+  "notes": "Research Question 1 (PROC MEANS Sum by COUNTY_NAME -> PROC SORT -> PROC PRINT -> PROC SGPLOT) adapted from the source; the %included data-prep pull-over-HTTP is replaced with an 8-row mock ltcf_analytic_file. The source references the STACKODSOUTPUT summary column as bare 'Sum'; this bundle references it as 'NET_INCOME_Sum' to work around a Jenner engine bug (STACKODSOUTPUT should emit a generic Sum + Variable column per SAS 9.4 docs but Jenner emits wide VARNAME_Stat naming) filed separately as a regression test -- see run notes, not referenced in the upstream PR."
+}

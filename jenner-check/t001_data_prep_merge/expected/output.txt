@@ -1,0 +1,9 @@
+
+  Obs                FAC_NAME    COUNTY_NAME      TYPE_CNTRL  FAC_NO  PATIENT_DAYS  PRDHR_MGT  PRDHR_RN  PRDHR_LVN  PRDHR_NA  PRDHR_TSP  PRDHR_PSY  PRDHR_OTH  TOT_HC_REV  TOT_HC_EXP  NONHC_NET  INC_TAX  EXT_ITEM  NET_INCOME      TYPE_CNTRL  DIS_LTC_PATIENT_HOSP
+-----  ----------------------  -------------  --------------  ------  ------------  ---------  --------  ---------  --------  ---------  ---------  ---------  ----------  ----------  ---------  -------  --------  ----------  --------------  --------------------
+    1  SUNNY OAKS CARE CENTER  Alameda        Investor Owned  100001         44998       1470     22807      17457     91467       2827          0       1530    14373456    13418298          0    12590         0      942568  Investor Owned                   180
+    2  BAYSIDE REHAB           Alameda        Non Profit      100002         10922       2080      3782       6433     24877          0          0          0     1760375     1809100          0      822         0      -49547  Non Profit                        95
+    3  VALLEY VIEW NURSING     Orange         Investor Owned  100003         30500       1900     15200      12000     60000       1200          0        800     9800000     8950000          0     4000         0      846000  Investor Owned                   211
+    4  HARBOR POINT LTC        Orange         County          100004         18000       1000      8000       5000     20000        500          0        300     5200000     5300000          0     1500         0     -101500  County                            60
+    5  GOLDEN GATE MANOR       San Francisco  Non Profit      100005         25000       1600     11000       9000     40000        900          0        500     7100000     6800000          0     2200         0      297800  Non Profit                       140
+
