@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_data_prep_merge",
+  "source_file": "STAT660-01_s21-team-3_data_preparation.sas",
+  "source_blob_sha": "722d0aed1fdcb6aba4c08a0db9479350725b6eea",
+  "source_commit": "b2ba7566e58ef82b2c2f12701cb0e9084e2072b3",
+  "notes": "Dedup (proc sort nodupkey) + two-stage match-merge logic copied verbatim from the source data-prep script; the proc http download of the three CHHS open datasets is replaced with small inline datalines matching the real column layout (staffing, profitability, utilization), including one deliberate duplicate FAC_NO and one missing FAC_NO to exercise the dedup step exactly as the original comments describe."
+}

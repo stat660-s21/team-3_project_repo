@@ -1,0 +1,26 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA ltcf_analytic_file
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote ltcf_analytic_file (8 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC SORT data=SummedSummary
+
+NOTE: Read 5 rows from SummedSummary.
+NOTE: Wrote SummedSummarySort (5 rows, 2 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Question 1 of 3: Do the Investor Owned long term care facilities on average make more net income than the Not for Profit long term care facilities?.
+NOTE: Option TITLE2 changed to Rationale: This should help identify if the type of ownership control impacts how profitable the long term care facility will be..
+NOTE: PROC PRINT data=SummedSummarySort
+
+NOTE: PROC PRINT completed: 5 observations printed, 1 variables
+NOTE: Option TITLE changed to Net Income by Type of Ownership Control.
+NOTE: PROC SGPLOT data=SummedSummarySort
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg

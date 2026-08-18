@@ -1,0 +1,16 @@
+  Question 1 of 3: What are the top five counties where long-term care facilities have the highest net profit margin?
+Rationale: This should help identify whether densely population locations in California may have more expensive long-term care facilities.
+
+
+     County     Net Income
+-----------  -------------
+Los Angeles  $1,553,018.00
+Santa Clara    $846,000.00
+Orange         $388,200.00
+Alameda        $248,253.00
+San Diego      $205,600.00
+
+... 1 more observations (showing 5 of 6)
+
+                                                  Net Income by County
+

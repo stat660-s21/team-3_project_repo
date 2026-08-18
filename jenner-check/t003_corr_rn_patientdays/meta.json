@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_corr_rn_patientdays",
+  "source_file": "STAT660-01_s21-team-3_data_analysis_by_CK.sas",
+  "source_blob_sha": "6abea89faf20ec8c900799b98689115ac77a9648",
+  "source_commit": "b2ba7566e58ef82b2c2f12701cb0e9084e2072b3",
+  "notes": "Research Question 2 (PROC CORR + PROC GPLOT of PRDHR_RN vs PATIENT_DAYS) copied verbatim; the %included data-prep pull-over-HTTP is replaced with an 8-row mock ltcf_analytic_file carrying just the two columns this analysis reads."
+}

@@ -1,0 +1,22 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA ltcf_analytic_file
+
+NOTE: Processing inline DATALINES (11 lines)
+
+NOTE: Read 11 rows from DATALINES.
+NOTE: Wrote ltcf_analytic_file (11 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC SORT data=SummedSummary3
+
+NOTE: Read 4 rows from SummedSummary3.
+NOTE: Wrote SummedSummarySort3 (4 rows, 2 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Question 3 of 3: What is the most common length of stay before discharge in each county?.
+NOTE: Option TITLE2 changed to Rationale: This would help identify whether long stays could be attributed to more profitable facilities..
+NOTE: PROC PRINT data=SummedSummarySort3
+
+NOTE: PROC PRINT completed: 4 observations printed, 1 variables
